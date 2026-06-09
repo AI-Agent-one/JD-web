@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>京东风格商城</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="icon" type="image/png" href="https://www.jd.com/favicon.ico">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>24215220134 胡杰 Web编程技术大作业</span>
+      <div class="nav-links">
+        <a href="profile.html">个人中心</a>
+        <a href="cart.html">购物车(<span data-cart-count>0</span>)</a>
+        <a data-auth-link href="login.html">登录/注册</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-main">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">JD</div>
+        <div>
+          <h1>京选购物商城</h1>
+          <p>仿京东综合购物网站前端实现</p>
+        </div>
+      </a>
+      <div class="search-bar">
+        <div class="search-box">
+          <input id="search-input" type="text" placeholder="搜索手机、电脑、零食、家电等商品">
+          <button class="search-btn" type="button">搜索</button>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a class="active" href="index.html">首页</a>
+        <a href="detail.html">商品详情</a>
+        <a href="cart.html">购物车</a>
+        <a href="checkout.html">结算</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <aside class="panel category-list">
+          <a href="#products">手机数码 <span>></span></a>
+          <a href="#products">电脑办公 <span>></span></a>
+          <a href="#products">家用电器 <span>></span></a>
+          <a href="#products">食品生鲜 <span>></span></a>
+          <a href="#products">美妆个护 <span>></span></a>
+          <a href="#products">家居日用 <span>></span></a>
+          <a href="#products">潮流服饰 <span>></span></a>
+          <a href="#products">运动户外 <span>></span></a>
+          <a href="#products">图书文娱 <span>></span></a>
+        </aside>
+
+        <section class="banner panel" id="bannerSlider">
+          <article class="banner-slide active" style="background: linear-gradient(135deg, #ff416c, #ff4b2b);">
+            <div>
+              <span class="banner-pill">🔥 618 巅峰狂欢</span>
+              <h2>全场低至5折<br>错过再等一年</h2>
+              <p>百亿补贴 + 跨店满减，每满300减50，上不封顶！</p>
+              <a class="primary-btn" href="#products">立即抢购</a>
+            </div>
+            <div class="banner-art">618 盛典</div>
+          </article>
+          <article class="banner-slide" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+            <div>
+              <span class="banner-pill">⚡ 限时秒杀</span>
+              <h2>整点抢大额券<br>爆款直降千元</h2>
+              <p>数码家电、美妆个护、食品生鲜，每日整点秒杀不容错过！</p>
+              <a class="ghost-btn" href="#products">去秒杀</a>
+            </div>
+            <div class="banner-art">秒杀专场</div>
+          </article>
+          <article class="banner-slide" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+            <div>
+              <span class="banner-pill">🎁 新人专享</span>
+              <h2>新人首单0元购<br>领618元大礼包</h2>
+              <p>注册即送新人专属优惠券，首单包邮，好货低至1分钱！</p>
+              <a class="primary-btn" href="login.html">领取礼包</a>
+            </div>
+            <div class="banner-art">新人福利</div>
+          </article>
+          <div class="slider-dots">
+            <span class="slider-dot active" data-index="0"></span>
+            <span class="slider-dot" data-index="1"></span>
+            <span class="slider-dot" data-index="2"></span>
+          </div>
+          <button class="slider-arrow slider-prev" id="prevBtn" type="button">‹</button>
+          <button class="slider-arrow slider-next" id="nextBtn" type="button">›</button>
+        </section>
+
+        <aside class="sidebar-box">
+          <h3 data-user-state>你好，请登录</h3>
+          <div class="badge-list">
+            <div class="badge-item">
+              <strong>智能科技</strong>
+              <p class="muted">手机、电脑、家电</p>
+            </div>
+            <div class="badge-item">
+              <strong>生活家居</strong>
+              <p class="muted">食品、美妆、家居</p>
+            </div>
+            <div class="badge-item">
+              <strong>潮流服饰</strong>
+              <p class="muted">服饰、运动、鞋包</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="panel">
+            <label for="search-input" class="muted">商品关键词</label>
+            <p style="margin:8px 0 0;">可直接在顶部搜索框输入商品名称、品牌或描述。</p>
+          </div>
+          <div class="panel">
+            <label for="category-filter" class="muted">分类筛选</label>
+            <select id="category-filter">
+              <option value="">全部分类</option>
+              <option value="手机数码">手机数码</option>
+              <option value="电脑办公">电脑办公</option>
+              <option value="家用电器">家用电器</option>
+              <option value="食品生鲜">食品生鲜</option>
+              <option value="美妆个护">美妆个护</option>
+            </select>
+          </div>
+          <div class="panel">
+            <label for="sort-filter" class="muted">排序方式</label>
+            <select id="sort-filter">
+              <option value="">默认推荐</option>
+              <option value="salesDesc">销量优先</option>
+              <option value="priceAsc">价格从低到高</option>
+              <option value="priceDesc">价格从高到低</option>
+            </select>
+          </div>
+          <div class="panel" style="display:grid;place-items:center;">
+            <a class="primary-btn" href="profile.html">查看个人中心</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>热门商品推荐</h2>
+            <p></p>
+          </div>
+          <a class="ghost-btn" href="cart.html">查看购物车</a>
+        </div>
+        <div class="product-grid" id="product-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>京选购物商城</strong>
+        <small>加入我们联系：123456789</small>
+      </div>
+      <div>学号：24215220134 ｜ 姓名：胡杰</div>
+    </div>
+  </footer>
+
+  <script src="data/products.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录注册 - 京选购物商城</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="icon" type="image/png" href="https://www.jd.com/favicon.ico">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Web编程技术大作业 - 登录与注册合法性校验</span>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="cart.html">购物车(<span data-cart-count>0</span>)</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-main">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">JD</div>
+        <div>
+          <h1>京选购物商城</h1>
+          <p>登录 / 注册 / 状态管理</p>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a class="active" href="login.html">登录注册</a>
+        <a href="profile.html">个人中心</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <h2>账号系统演示</h2>
+      <p class="muted">欢迎登录/注册JD网站</p>
+    </div>
+
+    <section class="auth-layout">
+      <div class="auth-panel panel">
+        <div class="tabs">
+          <button type="button" class="active" data-mode="login">登录</button>
+          <button type="button" data-mode="register">注册</button>
+        </div>
+
+        <div id="auth-message" class="message hidden"></div>
+
+        <div id="login-panel">
+          <form id="login-form" class="auth-form">
+            <div class="field">
+              <label for="login-username">用户名</label>
+              <input id="login-username" type="text" placeholder="请输入注册时的用户名">
+            </div>
+            <div class="field">
+              <label for="login-password">密码</label>
+              <input id="login-password" type="password" placeholder="请输入密码">
+            </div>
+            <button class="primary-btn" type="submit">立即登录</button>
+          </form>
+        </div>
+
+        <div id="register-panel" class="hidden">
+          <form id="register-form" class="auth-form">
+            <div class="field">
+              <label for="register-username">用户名</label>
+              <input id="register-username" type="text" placeholder="至少 2 个字符">
+            </div>
+            <div class="field">
+              <label for="register-password">密码</label>
+              <input id="register-password" type="password" placeholder="至少 6 位密码">
+            </div>
+            <div class="field">
+              <label for="register-confirm">确认密码</label>
+              <input id="register-confirm" type="password" placeholder="再次输入密码">
+            </div>
+            <button class="primary-btn" type="submit">完成注册</button>
+          </form>
+        </div>
+      </div>
+
+      <aside class="info-panel panel">
+        <h3>需要帮助？</h3>
+        <div class="stat-list">
+          <div class="stat-item">
+            <strong>忘记密码</strong>
+            <p class="muted">请联系后台工作人员：12345678</p>
+          </div>
+          <div class="stat-item">
+            <strong>新人注册可享优惠</strong>
+            <p class="muted">JD官方注册优惠活动，注册即送价值1888大礼包</p>
+          </div>
+          <div class="stat-item">
+            <strong>老用户回归优惠</strong>
+            <p class="muted">老用户回归，可享受折扣优惠</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>学号：24215220134 ｜ 姓名：胡杰</div>
+      <div><small>仿京东购物网站课程大作业</small></div>
+    </div>
+  </footer>
+
+  <script src="data/products.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

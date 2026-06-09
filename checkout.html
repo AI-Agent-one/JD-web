@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>提交订单与结算 - 京选购物商城</title>
+  <link rel="icon" type="image/png" href="https://www.jd.com/favicon.ico">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>结算页面演示提交订单、收货信息与优惠计算逻辑</span>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="cart.html">购物车</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-main">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">JD</div>
+        <div>
+          <h1>提交订单</h1>
+          <p>填写地址后即可生成本地订单记录</p>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="cart.html">购物车</a>
+        <a class="active" href="checkout.html">结算</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <h2>确认订单信息</h2>
+      <p class="muted">请先登录，再填写收货人、电话、地址与订单备注。</p>
+    </div>
+
+    <section class="checkout-layout">
+      <div class="panel">
+        <form id="checkout-form" class="stack-form">
+          <div class="field">
+            <label for="receiver">收货人</label>
+            <input id="receiver" type="text" placeholder="请输入收货人姓名">
+          </div>
+          <div class="field">
+            <label for="receiver-phone">联系电话</label>
+            <input id="receiver-phone" type="text" placeholder="请输入手机号">
+          </div>
+          <div class="field">
+            <label for="receiver-address">详细地址</label>
+            <textarea id="receiver-address" rows="4" placeholder="请输入收货地址"></textarea>
+          </div>
+          <div class="field">
+            <label for="pay-method">支付方式</label>
+            <select id="pay-method">
+              <option>在线支付</option>
+              <option>货到付款</option>
+              <option>校园一卡通模拟支付</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="remark">订单备注</label>
+            <textarea id="remark" rows="3" placeholder="可填写配送要求、时间偏好等"></textarea>
+          </div>
+          <button class="primary-btn" type="submit">提交订单</button>
+        </form>
+      </div>
+      <div id="checkout-summary"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>学号：24215220134 ｜ 姓名：胡杰</div>
+      <div><small>订单提交后会在个人中心中自动显示。</small></div>
+    </div>
+  </footer>
+
+  <script src="data/products.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

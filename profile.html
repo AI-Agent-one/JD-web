@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人中心 - 京选购物商城</title>
+  <link rel="icon" type="image/png" href="https://www.jd.com/favicon.ico">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span data-user-state>你好，请登录</span>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="cart.html">购物车(<span data-cart-count>0</span>)</a>
+        <a data-auth-link href="login.html">登录/注册</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-main">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">JD</div>
+        <div>
+          <h1>个人中心</h1>
+          <p>管理资料并查看本地订单记录</p>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="checkout.html">结算</a>
+        <a class="active" href="profile.html">个人中心</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <h2>用户资料与历史订单</h2>
+      <p class="muted">满足作业中的个人中心页要求，可编辑昵称、电话、地址与签名。</p>
+    </div>
+
+    <section class="profile-layout">
+      <div class="panel" id="profile-info"></div>
+      <div class="panel">
+        <h3>编辑个人资料</h3>
+        <form id="profile-form" class="stack-form">
+          <div class="field">
+            <label for="profile-nickname">昵称</label>
+            <input id="profile-nickname" type="text">
+          </div>
+          <div class="field">
+            <label for="profile-phone">联系电话</label>
+            <input id="profile-phone" type="text">
+          </div>
+          <div class="field">
+            <label for="profile-address">常用地址</label>
+            <textarea id="profile-address" rows="3"></textarea>
+          </div>
+          <div class="field">
+            <label for="profile-signature">个性签名</label>
+            <textarea id="profile-signature" rows="3"></textarea>
+          </div>
+          <button class="primary-btn" type="submit">保存资料</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <div>
+          <h2>我的订单</h2>
+          <p>订单来自结算页面提交后的本地记录</p>
+        </div>
+      </div>
+      <div id="profile-orders" style="display:grid;gap:18px;"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>学号：24215220134 ｜ 姓名：胡杰</div>
+      <div><small>支持订单展示与个人资料保存。</small></div>
+    </div>
+  </footer>
+
+  <script src="data/products.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

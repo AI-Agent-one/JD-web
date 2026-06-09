@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>商品详情 - 京选购物商城</title>
+  <link rel="icon" type="image/png" href="https://www.jd.com/favicon.ico">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span data-user-state>你好，请登录</span>
+      <div class="nav-links">
+        <a href="index.html">返回首页</a>
+        <a href="cart.html">购物车(<span data-cart-count>0</span>)</a>
+        <a data-auth-link href="login.html">登录/注册</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-main">
+      <a class="logo" href="index.html">
+        <div class="logo-badge">JD</div>
+        <div>
+          <h1>商品详情展示页</h1>
+          <p>支持立即购买与加入购物车</p>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">首页</a>
+        <a class="active" href="detail.html">商品详情</a>
+        <a href="checkout.html">提交订单</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="detail-page"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>学号：24215220134 ｜ 姓名：胡杰</div>
+      <div><small>支持通过 URL 参数切换不同商品详情。</small></div>
+    </div>
+  </footer>
+
+  <script src="data/products.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
